@@ -368,18 +368,18 @@
         shopeeUrl: "https://shopee.com.br/Gift-Card-PlayStation-Store-R-100-i.962032865.23692370532?utm_source=an_18144380000&utm_medium=affiliates&utm_campaign=central_gtavi_br&utm_content=giftcard_gta6&utm_term=cctaa1899mkb"
       },
       {
-        id: "gta_v_ps5_midia_fisica",
+        id: "gta_vi_ps5_code_in_box",
         category: "GTA6",
-        badge: "🌴 ESQUENTA PARA LEONIDA",
-        title: "Jogo Grand Theft Auto V (GTA 5 Edição Nova Geração PS5 & Xbox Series X)",
-        desc: "Versão remasterizada em 4K 60fps com Ray Tracing e GTA Online incluso. Mídia física original lacrada. Confira a disponibilidade na loja.",
-        priceHint: "Shopee: R$ 161,40 no Pix (15/12) • Amazon e ML: confira o preço na loja",
+        badge: "🌴 JÁ LANÇADO • CODE IN BOX",
+        title: "Grand Theft Auto VI — PS5 (edição física, code in box)",
+        desc: "Edição física em caixa com código de download (code in box), sem disco. Código para conta PlayStation brasileira. Lançado em 19/11/2026. Confira preço e disponibilidade na loja.",
+        priceHint: "Confira o preço na loja",
         amazonLabel: "Confira o preço na loja",
         meliLabel: "Confira o preço na loja",
-        shopeeLabel: "R$ 161,40 no Pix (15/12)",
-        amazonUrl: "https://www.amazon.com.br/dp/B0B12DV64Y?tag=txgames-20&linkCode=ll2",
-        meliUrl: "https://www.mercadolivre.com.br/jogo-gta-5-ps5-grand-theft-auto-v-ps5-midia-fisica/p/MLB22379833?matt_tool=65544&matt_word=central_gtavi_br_127800315_gtav_ps5",
-        shopeeUrl: "https://shopee.com.br/Grand-Theft-Auto-V-GTA-5-PS5-Midia-Fisica-i.594422693.21826266556?utm_source=an_18144380000&utm_medium=affiliates&utm_campaign=central_gtavi_br&utm_content=gtav_ps5&utm_term=cctaa1899mkb"
+        shopeeLabel: "Confira o preço na loja",
+        amazonUrl: "https://www.amazon.com.br/dp/B0H73LWCVQ?tag=txgames-20&linkCode=ll2",
+        meliUrl: "",
+        shopeeUrl: "https://shopee.com.br/Grand-Theft-Auto-VI-Playstation-5-i.687017291.58273246336?utm_source=an_18144380000&utm_medium=affiliates&utm_campaign=central_gtavi_br&utm_content=gtavi_ps5&utm_term=cctaa1899mkb"
       },
       {
         id: "ps5_slim_disco",
@@ -523,7 +523,7 @@
       }
     ];
 
-    const STORAGE_KEY = "central_gtavi_products_v7";
+    const STORAGE_KEY = "central_gtavi_products_v8";
     let products = [];
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
@@ -647,12 +647,12 @@
     function buildDmMessageForTrigger(trigger) {
       if (trigger === "GTA6") {
         const pGift = products[0];
-        const pGtaV = products[1];
-        return `🔥 Salve! Aqui estão os links para comprar GTA VI já lançado, Gift Card PlayStation e GTA V PS5. Preços e estoque mudam — confira na loja:
+        const pGtaVi = products[1];
+        return `🔥 Salve! Aqui estão os links para comprar GTA VI já lançado (edição física code in box, sem disco) e Gift Card PlayStation. Preços e estoque mudam — confira na loja:
 
-🟠 Amazon (GTA V PS5): ${pGtaV.amazonUrl}
+🟠 Amazon (GTA VI PS5 edição física code in box — confira o preço na loja): ${pGtaVi.amazonUrl}
 🟡 Mercado Livre (Gift Card PlayStation — confira o preço na loja): ${pGift.meliUrl}
-🟡 Mercado Livre (GTA V PS5 Mídia Física — confira o preço na loja): ${pGtaV.meliUrl}
+🟠 Shopee (GTA VI PS5 edição física code in box — confira o preço na loja): ${pGtaVi.shopeeUrl}
 🟠 Shopee (Gift Card PlayStation R$ 100,00 no Pix em 15/12): ${pGift.shopeeUrl}
 
 🌴 Vitrine completa na bio do @central.gtavi.br: https://tthiagoabreu.github.io/central.gtavi.br/`;
